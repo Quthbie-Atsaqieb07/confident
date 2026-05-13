@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Belajar Box CSS</title>
+    <style>
+        /* Ini adalah bagian CSS untuk menghias kotak */
+        .kotak-profil {
+            background-color: rgb(180, 47, 47); /* Warna latar */
+            width: 1000px;               /* Lebar kotak */
+            padding: 100px;              /* Jarak di dalam kotak */
+            border: 10px solid rgb(0, 0, 0);     /* Garis pinggir */
+            border-radius: 15px;        /* Membuat sudut melengkung */
+            text-align: center;         /* Teks di tengah */
+            margin: 50px auto;          /* Kotak berada di tengah halaman */
+            font-family: georgia;
+        }
+
+        .foto-dummy {
+            object-fit: cover;
+            background-color: white;
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 15px;
+            border-radius: 50%;         /* Membuat lingkaran */
+            line-height: 100px;         /* Agar teks di tengah lingkaran */
+        }
+        img{ width: 100px;
+            height: 100px;
+            margin: 0 auto 15px;
+            border-radius: 50%;         /* Membuat lingkaran */
+            line-height: 100px; }
+    </style>
+</head>
+<body>
+
+    <div class="kotak-profil">
+        <div class="foto-dummy"><img src="https://images.pexels.com/photos/10020710/pexels-photo-10020710.jpeg"></div>
+        <h1>Shinichi Kudo</h1>
+        <p>siswa kelas 2-B SMA Teitan</p>
+        <button>SAYA DARI JEPANG</button>
+        <img src="SHINICHI.jpg" alt="">
+    </div>
+    <div>HIDUP JOKOWI</div>
+
+</body>
+</html>
